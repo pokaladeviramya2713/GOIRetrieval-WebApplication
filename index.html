@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOI Retrieval - AI-Powered Governance</title>
+    <meta name="description" content="Official AI-powered assistant for the Ministry of Education, Government of India. Access regulations, policies, and schemes instantly.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Splash Screen Overlay -->
+    <div id="splash-screen" class="splash-overlay">
+        <div class="splash-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="GOI Retrieval Logo" class="splash-logo">
+            </div>
+            <h1 class="splash-title">GOI RETRIEVAL</h1>
+            <p class="splash-subtitle">AI-POWERED GOVERNANCE</p>
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+            <p class="splash-version">Version 2.1.0</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="logo.png" alt="Logo" width="40" height="40">
+                    <span>GOI Retrieval</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    <a href="#department" class="nav-link">Department</a>
+                    <a href="#contact" class="nav-link btn-contact">Contact Us</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <span class="badge">Official Portal</span>
+                    <h1>Intelligent Governance <br>At Your Fingertips</h1>
+                    <p>GOI Retrieval is an AI-powered assistant developed by the Ministry of Education, Government of India. It helps officials quickly access government regulations, policies, schemes, and circulars through intelligent search and retrieval.</p>
+                    <div class="hero-btns">
+                        <a href="login.html" class="btn-primary">Get Started</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card ai-card">
+                        <div class="icon-circle purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <h4>AI Assist</h4>
+                            <p>Real-time policy answers</p>
+                        </div>
+                    </div>
+                    <div class="floating-card audit-card">
+                        <div class="icon-circle green">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <div class="card-info">
+                            <h4>Compliance Audit</h4>
+                            <p>Instant regulation check</p>
+                        </div>
+                    </div>
+                    <div class="hero-main-visual">
+                        <img src="logo.png" alt="App Logo" class="hero-logo-large">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Advanced AI Features</h2>
+                    <p>Empowering government officials with cutting-edge retrieval technology.</p>
+                </div>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon navy">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                        </div>
+                        <h3>Smart Search</h3>
+                        <p>Contextual retrieval of government circulars and policies using advanced NLP.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                        </div>
+                        <h3>AI Chatbot</h3>
+                        <p>Interactive assistance to clarify complex regulatory requirements in seconds.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon purple">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </div>
+                        <h3>Report Generation</h3>
+                        <p>Automated PDF reports for compliance audits and gap analysis findings.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Department Section -->
+        <section id="department" class="department">
+            <div class="container">
+                <div class="dept-card">
+                    <div class="dept-info">
+                        <span class="label">Organization Details</span>
+                        <h3>Ministry of Education</h3>
+                        <p>Government of India</p>
+                        <hr>
+                        <p class="dept-desc">The Ministry of Education (MoE), formerly the Ministry of Human Resource Development, is responsible for the implementation and formulation of policies related to education in India.</p>
+                    </div>
+                    <div class="dept-stats">
+                        <div class="stat-item">
+                            <span class="stat-val">2.1.0</span>
+                            <span class="stat-lab">Stable Version</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-val">Active</span>
+                            <span class="stat-lab">Portal Status</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <footer id="contact" class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="nav-logo">
+                            <img src="logo.png" alt="Logo" width="48" height="48" style="border-radius: 8px;">
+                            <span>GOI Retrieval</span>
+                        </div>
+                        <p>Empowering officials with AI-driven policy intelligence.</p>
+                    </div>
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <p>goiretrieval@gmail.com</p>
+                        <p>New Delhi, India</p>
+                    </div>
+                    <div class="footer-links">
+                        <h4>Legal</h4>
+                        <a href="#">Terms & Conditions</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Ministry of Education, Government of India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Settings - GOI Retrieval</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-body security-settings-page">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <!-- Sidebar content same as others -->
+        <div class="sidebar-logo">
+            <img src="logo.png" alt="Logo" style="width: 42px; height: 42px; border-radius: 8px;">
+            <span>GOI Retrieval</span>
+        </div>
+        <nav class="nav-menu">
+            <div class="nav-item">
+                <a href="dashboard.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                    <span>Dashboard</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="search.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <span>Search</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="browse.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                    <span>Browse docs</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="reports.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg>
+                    <span>Reports</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="assistant.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                    <span>AI Assistant</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="audit.html" class="nav-link-db">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                    <span>AI Audit</span>
+                </a>
+            </div>
+            <div class="nav-item">
+                <a href="profile.html" class="nav-link-db active">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    <span>Profile</span>
+                </a>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <a href="index.html" class="nav-link-db">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-dashboard">
+        <header class="db-header">
+            <div class="header-left">
+                <a href="profile.html" class="back-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    <span>Back to Profile</span>
+                </a>
+                <h1 style="margin-top: 15px;">Security Settings</h1>
+                <p>Protect your account with advanced security features</p>
+            </div>
+        </header>
+
+        <div class="settings-container">
+            <!-- 2FA Section -->
+            <div class="settings-card">
+                <div class="setting-title-row">
+                    <h3>Two-Factor Authentication (2FA)</h3>
+                    <div class="status-badge" id="2fa-status">Disabled</div>
+                </div>
+                <p class="setting-desc">Add an extra layer of security by requiring a verification code sent to your email during login.</p>
+                <div class="form-actions" style="justify-content: flex-start; margin-top: 20px;">
+                    <button class="btn-primary" id="btn-toggle-2fa">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <span id="2fa-btn-text">Enable 2FA</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Password Section -->
+            <div class="settings-card" style="margin-top: 30px;">
+                <h3>Change Password</h3>
+                <p class="setting-desc">Ensure your account stays secure by using a strong, unique password.</p>
+                
+                <form id="change-password-form" class="settings-form" style="margin-top: 20px;">
+                    <div class="form-group">
+                        <label>New Password</label>
+                        <input type="password" id="new-password" placeholder="Min 8 characters" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm New Password</label>
+                        <input type="password" id="confirm-password" placeholder="Repeat new password" required>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn-save">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                            <span>Update Password</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Login History Section -->
+            <div class="settings-card" style="margin-top: 30px;">
+                <h3>Login Activity</h3>
+                <p class="setting-desc">Recent devices that have accessed your account.</p>
+                <div class="device-list" id="device-list">
+                    <!-- Data injected by JS -->
+                    <div class="loading-small">Fetching device info...</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
